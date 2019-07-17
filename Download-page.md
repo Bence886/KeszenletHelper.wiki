@@ -1,0 +1,1 @@
+### [Download](https://github.com/Bence886/KeszenletHelper/blob/master/app/release/keszenleti_app_helper.apk)
