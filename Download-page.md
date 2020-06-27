@@ -6,3 +6,4 @@
 ### [Download v1.2.3](https://github.com/Bence886/KeszenletHelper/raw/master/app/release/SMS_riasztas_figyelo_szolgaltatas_1.2.3.apk)
 ### [Download v1.2.4](https://github.com/Bence886/KeszenletHelper/raw/master/app/release/SMS_riasztas_figyelo_szolgaltatas_1.2.4.apk)
 ### [Download v1.2.5](https://github.com/Bence886/KeszenletHelper/raw/master/app/release/SMS_riasztas_figyelo_szolgaltatas_1.2.5.apk)
+### [Download v1.3.0](https://github.com/Bence886/KeszenletHelper/raw/master/app/release/SMS_riasztas_figyelo_szolgaltatas_1.3.0.apk)
